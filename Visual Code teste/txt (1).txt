@@ -1,0 +1,16 @@
+<DOCTYPE html>
+<html>
+<head><title> Sistema Login</title> </head>  
+<link rel="stylesheet" href="estilo.css"> 
+<body>
+<form>  
+<fieldset>    
+<p><h1>Seja bem vindo</h1></p>
+<input type="text" placeholder="Nome"></br></br>
+<input type="password" placeholder="Senha"></br></br>
+<button type="submit">Entrar</button>
+<p>Não tem senha? Registre-se</p>
+</fieldset> 
+</form> 
+</body>
+</html>
